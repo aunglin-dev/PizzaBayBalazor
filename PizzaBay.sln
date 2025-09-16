@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaBay", "PizzaBay\PizzaBay.csproj", "{04D9E1FF-57DE-48D8-B2AF-A7B7C6B5D227}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaPayServer", "PizzaPayServer\PizzaPayServer.csproj", "{3CC8C9DB-C3CE-4718-84E4-3DB39BDDA255}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaBayLogic", "PizzaBayLogic\PizzaBayLogic.csproj", "{41621A93-F270-4CBC-B026-0BE8E938A9C1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04D9E1FF-57DE-48D8-B2AF-A7B7C6B5D227}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04D9E1FF-57DE-48D8-B2AF-A7B7C6B5D227}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04D9E1FF-57DE-48D8-B2AF-A7B7C6B5D227}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04D9E1FF-57DE-48D8-B2AF-A7B7C6B5D227}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CC8C9DB-C3CE-4718-84E4-3DB39BDDA255}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CC8C9DB-C3CE-4718-84E4-3DB39BDDA255}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CC8C9DB-C3CE-4718-84E4-3DB39BDDA255}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CC8C9DB-C3CE-4718-84E4-3DB39BDDA255}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41621A93-F270-4CBC-B026-0BE8E938A9C1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41621A93-F270-4CBC-B026-0BE8E938A9C1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41621A93-F270-4CBC-B026-0BE8E938A9C1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41621A93-F270-4CBC-B026-0BE8E938A9C1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18709364-D236-45B9-8F39-67E7F024D557}
+	EndGlobalSection
+EndGlobal
